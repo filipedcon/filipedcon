@@ -23,7 +23,7 @@
 
 ### 👨‍💻 About Me
 
-I'm a Brazilian **Full Stack Developer** with over 3 years of experience building web applications, AI solutions and workflow automations. 🇧🇷
+I'm a Brazilian **Full Stack Developer** with over 3 years of experience building web applications, GIS solutions, and workflow automations. 🇧🇷
 
 - 🚗 Currently working as an **Electronics Platforms Researcher** at **Ford Motor Company**.
 - 🎓 Pursuing a Bachelor's degree in **Software Engineering** at **Universidade Católica do Salvador (UCSal)**, holding a Technical Degree in IT from **IFBA**.
@@ -35,18 +35,18 @@ I'm a Brazilian **Full Stack Developer** with over 3 years of experience buildin
 
 ### 🛠️ Tech Stack & Tools
 
-**Languages & Frameworks**
+**Backend & Web Development**
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ruby,rails,py,java,spring,js,ts,react,html,css" alt="Languages and Frameworks" />
+    <img src="https://skillicons.dev/icons?i=py,ts,fastapi,react,html,css" alt="Backend and Web Development" />
   </a>
 </p>
 
-**Databases, Cloud & Infrastructure**
+**Cloud, Infrastructure (IaC) & Databases**
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=postgres,sqlite,gcp,aws,terraform,docker,linux,git,githubactions,figma" alt="Databases, Cloud and Tools" />
+    <img src="https://skillicons.dev/icons?i=gcp,aws,terraform,postgres,sqlite,git,linux" alt="Cloud, IaC and Databases" />
   </a>
 </p>
 
-**Also working with:** `BigQuery` · `OpenLayers` · `GIS` · `Claude Code` · `OpenCode` · `Agentic Workflows`
+**Also working with:** `BigQuery` · `AWS S3` · `Claude Code` · `OpenCode` · `Agentic Workflows`
