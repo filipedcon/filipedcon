@@ -38,7 +38,7 @@ I'm a Brazilian **Full Stack Developer** with over 3 years of experience buildin
 **Backend & Web Development**
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,ts,fastapi,react" alt="Backend and Web Development" />
+    <img src="https://skillicons.dev/icons?i=py,ts,js,fastapi,react" alt="Backend and Web Development" />
   </a>
 </p>
 
